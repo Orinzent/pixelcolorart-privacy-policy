@@ -1,0 +1,1 @@
+# pixelcolorart-privacy-policy
